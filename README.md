@@ -2,6 +2,22 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
 
+## Kata10 Prompt
+
+```
+Kata 10 — Multiple Instances
+Task:
+Render the same component selector three times.
+Constraints:
+•	Each instance must track independent state
+•	Mutating one must not affect others
+Deliverable:
+•	Component with internal state
+•	Template showing isolation
+Reflection Trigger:
+How is this just object instantiation mapped to the DOM?
+```
+
 ## Development server
 
 To start a local development server, run:
